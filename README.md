@@ -2,7 +2,7 @@
 
 # TankPilot
 
-TankPilot (aus dem WurzelPilot-Umfeld) · WurzelPilot auf [Instagram](https://www.instagram.com/wurzelpilot/) und [YouTube](https://www.youtube.com/channel/UCVFGtvAzzhdC8M2RNyk-Ppw)
+TankPilot · Kontakt: wurzelpilot@gmail.com
 
 **Nährlösungs-Rechner und Tagebuch für Hydroponik. Für einen Tank, kostenlos, ohne Internet, ohne Konto, ohne Werbung.**
 
@@ -113,7 +113,7 @@ Eine ausführliche Anleitung findest du in der App unter **Einstellungen**.
 - In der **Düngerliste** ist am Anfang nichts eingeschaltet. Du wählst nur, was du wirklich hast, und kannst jeden Wert ändern.
 - **Vergleiche die Werte immer mit deinem Etikett**, auch bei geprüften Düngern. Hersteller ändern ihre Mischungen. Ist eine Angabe unklar, steht dort „unsicher“.
 - Die Ziel-EC richtet sich nach deinem Wasser. Hartes Wasser bekommt einen etwas höheren Zielwert als Osmosewasser.
-- Die App ist für einen Tank gemacht, kostenlos und ohne Zeitlimit.
+- Die App ist für einen Tank gemacht und kostenlos.
 - Zitronensäure und Mischungen aus mehreren Säuren werden nicht unterstützt.
 - Die Nährstoffwerte im Tank sind zwischen zwei Neuansätzen geschätzt. Die Messung hat immer Vorrang.
 - Der Pflanzendoktor gibt eine Einschätzung, keine sichere Diagnose.
