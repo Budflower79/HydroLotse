@@ -37,6 +37,10 @@ Du trägst dein Wasser ein, wählst deine Dünger aus einer Liste oder gibst sie
 | :---: | :---: | :---: |
 | <img src="bilder/7-tagebuch.png" alt="Tagebuch mit Verlauf von EC und pH" width="240"> | <img src="bilder/8-doktor.png" alt="Pflanzendoktor mit Zeichnungen der Blätter" width="240"> | <img src="bilder/9-einschaetzung.png" alt="Rückfrage und Einschätzung des Pflanzendoktors" width="240"> |
 
+| **Plus-Knopf** |
+| :---: |
+| <img src="bilder/10-plus-menue.png" alt="Geöffneter Plus-Knopf mit großen Knöpfen zum Eintragen" width="240"> |
+
 Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rechnet sie für dein Wasser und deine Dünger aus.
 
 ## Was die App kann
@@ -58,6 +62,7 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Zink:** Mit einer Zink-Lösung füllt die App das Zink bis zum Ziel auf
 - **Eigenes Wasser:** rechnet mit deiner Wasseranalyse, auch Osmose- und Regenwasser oder gemischt
 - **Dünger-Datei:** speichert deine Dünger in eine Datei und lädt sie auf einem anderen Handy wieder, ohne Internet
+- **Düngerlisten-Tool:** Viele Dünger auf einmal eintragen, auch am PC. Datei [Duengerliste.html](../../releases/latest/download/Duengerliste.html) herunterladen und im Browser öffnen, sie läuft ohne Internet. Eintragen, speichern und in der App unter **Mehr → Salze & Zusatz → Dünger aus Datei laden** einspielen
 - **Eigene Säure:** Phosphorsäure, Salpetersäure oder Schwefelsäure in deiner Stärke
 - **Eigenes pH-Plus (freiwillig):** Kaliumkarbonat-Lösung oder Kalilauge in deiner Stärke, dann nennt die App die Menge in ml
 - **Nährstoffe:** Ziel, guter Bereich und Grenzen für zwölf Nährstoffe, passend zu Phase, Sorte und Stärke. Die Werte im Tank sind geschätzt
@@ -67,6 +72,8 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 
 - **Einsteiger oder Profi:** Als Einsteiger liest du bei jedem Schritt, warum er nötig ist. Als Profi siehst du dieselben Werte und Warnungen ohne Erklärungen. Wechseln geht jederzeit
 - **Übersicht:** dein Tank mit dem nächsten Schritt auf einen Blick
+- **Mit einer Hand:** Die Bereiche liegen unten in der Leiste, seitlich wischen wechselt zwischen ihnen. Der Plus-Knopf öffnet große Knöpfe zum Eintragen
+- **Vibration:** kurz beim Tippen und Wischen, länger beim Eintragen. Unter **Mehr** kannst du sie ausschalten
 - **Kalender:** Messen, Lösungswechsel, Phase, Kalibrieren und Ernte trägt die App selbst ein, eigene Aufgaben kommen dazu
 - **Erinnerung:** auf Wunsch einmal am Tag eine Meldung, auch bei geschlossener App
 - **Tagebuch:** Messungen mit Verlauf, Notizen, Fotos, Training, Schnitt und Ernte, auch je Pflanze
@@ -83,7 +90,7 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 
 ## Installieren
 
-1. Unter **[Releases](../../releases/latest)** die Datei `tankpilot-1.17.2.apk` herunterladen.
+1. Unter **[Releases](../../releases/latest)** die Datei `tankpilot-1.18.1.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben. Danach kannst du die Erlaubnis wieder ausschalten.
 4. TankPilot öffnen und die Einrichtung durchgehen.
@@ -94,7 +101,7 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 
 Leg dir bereit:
 
-- Wasserwerte vom Wasserwerk (stehen meist auf dessen Webseite)
+- Wasserwerte vom Wasserwerk (stehen meist auf dessen Webseite). Findest du sie nicht, frag per E-Mail bei deinem Wasserversorger nach
 - Etiketten deiner Dünger und Säuren
 - Maße deines Tanks
 - EC- und pH-Messgerät, Feinwaage, Messspritze, Schutzbrille und Handschuhe
@@ -106,7 +113,7 @@ Dann:
 3. **Eintragen:** EC und pH messen und speichern.
 4. **Dranbleiben:** Regelmäßig Füllhöhe, EC und pH messen. Danach steht oben auf der Tank-Seite, was zu tun ist.
 
-Eine ausführliche Anleitung findest du in der App unter **Einstellungen**.
+Eine ausführliche Anleitung findest du in der App unten unter **Mehr**.
 
 ## Gut zu wissen
 
@@ -127,7 +134,7 @@ Nur zum Herunterladen. Danach läuft alles auf dem Handy.
 Nein, nur für Android.
 
 **Meine EC wird in µS/cm oder ppm angezeigt. Geht das?**
-Ja, die Einheit für die Eingabe stellst du in den Einstellungen um.
+Ja, die Einheit für die Eingabe stellst du unter **Mehr** um.
 
 **Die Erinnerung kommt nicht oder zu spät.**
 Schalte sie im Kalender ein und erlaube der App Benachrichtigungen. Android zeigt die Meldung bis zu einer Stunde später, im Energiesparmodus manchmal noch später.
@@ -145,13 +152,13 @@ Schreib an wurzelpilot@gmail.com.
 
 TankPilot hat keine Internet-Berechtigung und kann selbst nichts verschicken. Es gibt kein Konto, keine Werbung und keine Auswertung.
 
-Die App nutzt zwei Berechtigungen, beide nur für die Erinnerung: Benachrichtigungen zeigen und nach einem Neustart des Handys weiterlaufen. Die Erinnerung ist aus, bis du sie einschaltest.
+Die App nutzt drei Berechtigungen. Zwei sind nur für die Erinnerung: Benachrichtigungen zeigen und nach einem Neustart des Handys weiterlaufen. Die Erinnerung ist aus, bis du sie einschaltest. Die dritte ist für die Vibration.
 
 Tanks, Tagebuch und Einstellungen speichert die App an zwei Stellen auf dem Handy. Geht eine kaputt, nimmt sie beim Start die andere.
 
 Ist auf deinem Handy die Android-Sicherung an, kann Android die Tankdaten in deinem Google-Konto sichern, Fotos nicht. Das macht Android, nicht die App. Du kannst es in den Einstellungen des Handys ausschalten. Verlass dich nicht nur darauf.
 
-Speichere ab und zu eine Sicherung: **Einstellungen → App & Sicherung → Sicherung speichern**. Fotos sind darin nicht enthalten.
+Speichere ab und zu eine Sicherung: **Mehr → App & Sicherung → Sicherung speichern**. Fotos sind darin nicht enthalten.
 
 ## Sicherheit und Haftung
 
@@ -171,8 +178,8 @@ Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird kei
 
 ## Prüfsumme
 
-SHA-256 von `tankpilot-1.17.2.apk`:
+SHA-256 von `tankpilot-1.18.1.apk`:
 
 ```
-75a6ec1fe123ce80fac1e0606b56dee033b824381c3c63a22e0eb4d8646bf1c6
+9b66865f8661658fa4bfca20df80131a857af2dbe51c62d60b182d5119277a30
 ```
