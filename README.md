@@ -1,12 +1,12 @@
-<p align="center"><img src="bilder/logo.png" alt="TankPilot Logo" width="300"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="bilder/logo-dunkel.png"><img src="bilder/logo.png" alt="HydroLotse Logo" width="360"></picture></p>
 
-# TankPilot
+# HydroLotse
 
-TankPilot · Kontakt: wurzelpilot@gmail.com
+Früher TankPilot · Kontakt: wurzelpilot@gmail.com
 
 **Nährlösungs-Rechner und Tagebuch für Hydroponik. Für einen Tank, kostenlos, ohne Internet, ohne Konto, ohne Werbung.**
 
-Du trägst dein Wasser ein, wählst deine Dünger aus einer Liste oder gibst sie nach Etikett ein und misst die Füllhöhe in cm. TankPilot sagt dir, wie viel Gramm Salz und wie viel Milliliter Säure in den Tank gehören, und begleitet dich bis zur Ernte.
+Du trägst dein Wasser ein, wählst deine Dünger aus einer Liste oder gibst sie nach Etikett ein und misst die Füllhöhe in cm. HydroLotse sagt dir, wie viel Gramm Salz und wie viel Milliliter Säure in den Tank gehören, und begleitet dich bis zur Ernte.
 
 **[Neueste Version herunterladen](../../releases/latest)** · Android 8 oder neuer · Sprache: Deutsch
 
@@ -90,12 +90,12 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 
 ## Installieren
 
-1. Unter **[Releases](../../releases/latest)** die Datei `tankpilot-1.18.1.apk` herunterladen.
+1. Unter **[Releases](../../releases/latest)** die Datei `hydrolotse-1.19.0.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben. Danach kannst du die Erlaubnis wieder ausschalten.
-4. TankPilot öffnen und die Einrichtung durchgehen.
+4. HydroLotse öffnen und die Einrichtung durchgehen.
 
-**Du hast schon eine ältere Version?** Speichere in der App eine Sicherung und installiere die neue Datei einfach darüber. Deine Daten bleiben erhalten. Die alte App vorher nicht löschen, sonst sind die Daten weg.
+**Du hast noch TankPilot?** HydroLotse ist dieselbe App mit neuem Namen und ersetzt TankPilot beim Installieren. Speichere vorher in der App eine Sicherung und installiere die neue Datei einfach darüber. Deine Daten bleiben erhalten. Die alte App vorher nicht löschen, sonst sind die Daten weg.
 
 ## Die ersten Schritte
 
@@ -139,6 +139,9 @@ Ja, die Einheit für die Eingabe stellst du unter **Mehr** um.
 **Die Erinnerung kommt nicht oder zu spät.**
 Schalte sie im Kalender ein und erlaube der App Benachrichtigungen. Android zeigt die Meldung bis zu einer Stunde später, im Energiesparmodus manchmal noch später.
 
+**Warum heißt die App nicht mehr TankPilot?**
+Den Namen gibt es schon bei anderen Apps. Alte Sicherungen und Dünger-Dateien aus TankPilot kannst du weiter laden.
+
 **Android warnt vor der Installation. Ist das normal?**
 Ja, das passiert bei jeder App, die nicht aus dem Play Store kommt. Mit der [Prüfsumme](#prüfsumme) kannst du kontrollieren, ob deine Datei unverändert ist.
 
@@ -150,7 +153,7 @@ Schreib an wurzelpilot@gmail.com.
 
 ## Deine Daten
 
-TankPilot hat keine Internet-Berechtigung und kann selbst nichts verschicken. Es gibt kein Konto, keine Werbung und keine Auswertung.
+HydroLotse hat keine Internet-Berechtigung und kann selbst nichts verschicken. Es gibt kein Konto, keine Werbung und keine Auswertung.
 
 Die App nutzt drei Berechtigungen. Zwei sind nur für die Erinnerung: Benachrichtigungen zeigen und nach einem Neustart des Handys weiterlaufen. Die Erinnerung ist aus, bis du sie einschaltest. Die dritte ist für die Vibration.
 
@@ -174,12 +177,12 @@ Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird kei
 
 ## Nutzung
 
-© 2026 TankPilot. Alle Rechte vorbehalten. Du darfst die App für den eigenen Gebrauch kostenlos nutzen. Verändern oder weiterverbreiten ist ohne Erlaubnis nicht gestattet.
+© 2026–2027 HydroLotse. Alle Rechte vorbehalten. Du darfst die App für den eigenen Gebrauch kostenlos nutzen. Verändern oder weiterverbreiten ist ohne Erlaubnis nicht gestattet.
 
 ## Prüfsumme
 
-SHA-256 von `tankpilot-1.18.1.apk`:
+SHA-256 von `hydrolotse-1.19.0.apk`:
 
 ```
-9b66865f8661658fa4bfca20df80131a857af2dbe51c62d60b182d5119277a30
+e42ac1ad6283df00f6664007df7a7d2252b8d646d76aa96ffb8c7fc332e30d31
 ```
