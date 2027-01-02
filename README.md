@@ -4,24 +4,24 @@
 
 Früher TankPilot · Kontakt: wurzelpilot@gmail.com
 
-**Nährlösungs-Rechner und Tagebuch für Hydroponik. Für einen Tank, kostenlos, ohne Internet, ohne Konto, ohne Werbung.**
+**Nährlösungs-Rechner und Tagebuch für Hydroponik. Für bis zu drei Tanks, kostenlos, quelloffen, ohne Internet, ohne Konto, ohne Werbung.**
 
 Du trägst dein Wasser ein, wählst deine Dünger aus einer Liste oder gibst sie nach Etikett ein und misst die Füllhöhe in cm. HydroLotse sagt dir, wie viel Gramm Salz und wie viel Milliliter Säure in den Tank gehören, und begleitet dich bis zur Ernte.
 
-**[Neueste Version herunterladen](../../releases/latest)** · Android 8 oder neuer · Sprache: Deutsch
+**[HydroLotse öffnen](https://budflower79.github.io/HydroLotse/)** · läuft im Browser auf Handy, Tablet und PC · Sprache: Deutsch
 
 ## Inhalt
 
 - [So sieht die App aus](#so-sieht-die-app-aus)
 - [Was die App kann](#was-die-app-kann)
-- [Installieren](#installieren)
+- [Loslegen](#loslegen)
+- [Umzug aus der Android-App](#umzug-aus-der-android-app)
 - [Die ersten Schritte](#die-ersten-schritte)
 - [Gut zu wissen](#gut-zu-wissen)
 - [Häufige Fragen](#häufige-fragen)
 - [Deine Daten](#deine-daten)
 - [Sicherheit und Haftung](#sicherheit-und-haftung)
-- [Nutzung](#nutzung)
-- [Prüfsumme](#prüfsumme)
+- [Quellcode und Lizenz](#quellcode-und-lizenz)
 
 ## So sieht die App aus
 
@@ -47,6 +47,7 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 
 ### Rechnen
 
+- **Bis zu drei Tanks:** Die Anzahl wählst du in der Einrichtung oder unter **Mehr → Tank**. Mit der Messrunde misst du alle nacheinander
 - **Neu ansetzen:** fertiges Rezept mit Mischanleitung zum Abhaken, in der richtigen Reihenfolge
 - **Nachfüllen:** sagt dir, ob Wasser reicht oder Nährlösung nötig ist, und warum
 - **pH einstellen:** nennt einen vorsichtigen Teilschritt und erinnert an das Nachmessen. Oft sind mehrere Schritte nötig, der nächste richtet sich nach der gemessenen Wirkung des letzten
@@ -62,8 +63,9 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Zink:** Mit einer Zink-Lösung füllt die App das Zink bis zum Ziel auf
 - **Eigenes Wasser:** rechnet mit deiner Wasseranalyse, auch Osmose- und Regenwasser oder gemischt
 - **Dünger-Datei:** speichert deine Dünger in eine Datei und lädt sie auf einem anderen Handy wieder, ohne Internet
-- **Düngerlisten-Tool:** Viele Dünger auf einmal eintragen, auch am PC. Datei [Duengerliste.html](../../releases/latest/download/Duengerliste.html) herunterladen und im Browser öffnen, sie läuft ohne Internet. Eintragen, speichern und in der App unter **Mehr → Salze & Zusatz → Dünger aus Datei laden** einspielen
+- **Düngerlisten-Tool:** Viele Dünger auf einmal eintragen, auch am PC. [Düngerlisten-Tool öffnen](https://budflower79.github.io/HydroLotse/D%C3%BCngerlisten-Tool/Duengerliste.html), eintragen, speichern und in HydroLotse unter **Mehr → Dünger → Dünger aus Datei laden** einspielen
 - **Eigene Säure:** Phosphorsäure, Salpetersäure oder Schwefelsäure in deiner Stärke
+- **Ohne Säure ansetzen (freiwillig):** mit fast reinem Osmosewasser. Die App prüft, ob es mit deinem Wasser geht, und rechnet den erwarteten pH aus
 - **Eigenes pH-Plus (freiwillig):** Kaliumkarbonat-Lösung oder Kalilauge in deiner Stärke, dann nennt die App die Menge in ml
 - **Nährstoffe:** Ziel, guter Bereich und Grenzen für zwölf Nährstoffe, passend zu Phase, Sorte und Stärke. Die Werte im Tank sind geschätzt
 - **Kontrolle:** zeigt Verhältnisse, Spurenelemente und Ionenbilanz
@@ -73,9 +75,8 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Einsteiger oder Profi:** Als Einsteiger liest du bei jedem Schritt, warum er nötig ist. Als Profi siehst du dieselben Werte und Warnungen ohne Erklärungen. Wechseln geht jederzeit
 - **Übersicht:** dein Tank mit dem nächsten Schritt auf einen Blick
 - **Mit einer Hand:** Die Bereiche liegen unten in der Leiste, seitlich wischen wechselt zwischen ihnen. Der Plus-Knopf öffnet große Knöpfe zum Eintragen
-- **Vibration:** kurz beim Tippen und Wischen, länger beim Eintragen. Unter **Mehr** kannst du sie ausschalten
+- **Vibration:** kurz beim Tippen und Wischen, länger beim Eintragen, nicht auf dem iPhone. Unter **Mehr** kannst du sie ausschalten
 - **Kalender:** Messen, Lösungswechsel, Phase, Kalibrieren und Ernte trägt die App selbst ein, eigene Aufgaben kommen dazu
-- **Erinnerung:** auf Wunsch einmal am Tag eine Meldung, auch bei geschlossener App
 - **Tagebuch:** Messungen mit Verlauf, Notizen, Fotos, Training, Schnitt und Ernte, auch je Pflanze
 - **Wochenrückblick zum Posten:** macht aus sieben Tagen ein Bild und einen Text für Forum oder Discord, mit pH und EC, Salzen und Säuren pro Liter, Wasserhärte und bis zu vier eigenen Fotos. Du wählst ab, was du nicht zeigen willst. Die App lädt nichts hoch, du postest selbst
 - **Licht & Luft:** Temperatur, Luftfeuchte und Lampe mit Zielwerten für jede Phase, auch die Tageslichtmenge (DLI)
@@ -92,14 +93,25 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Lernt mit:** merkt sich, was bei dir geholfen hat
 - Am Rezept ändert er nie etwas ohne dich.
 
-## Installieren
+## Loslegen
 
-1. Unter **[Releases](../../releases/latest)** die Datei `hydrolotse-1.20.0.apk` herunterladen.
-2. Die Datei auf dem Handy öffnen.
-3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben. Danach kannst du die Erlaubnis wieder ausschalten.
-4. HydroLotse öffnen und die Einrichtung durchgehen.
+Öffne **[budflower79.github.io/HydroLotse](https://budflower79.github.io/HydroLotse/)**. Nichts muss installiert werden, und nach dem ersten Öffnen läuft alles auch ohne Internet.
 
-**Du hast noch TankPilot?** HydroLotse ist dieselbe App mit neuem Namen und ersetzt TankPilot beim Installieren. Speichere vorher in der App eine Sicherung und installiere die neue Datei einfach darüber. Deine Daten bleiben erhalten. Die alte App vorher nicht löschen, sonst sind die Daten weg.
+**Am besten zuerst auf den Startbildschirm legen, dann einrichten:**
+
+- **iPhone und iPad:** in Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. Starte HydroLotse danach immer von dort. Dieses Symbol hat einen eigenen Speicher, und Safari kann Daten einer Seite löschen, die du länger nicht öffnest.
+- **Android:** im Menü des Browsers „Zum Startbildschirm hinzufügen“ oder „App installieren“.
+- **PC:** Lesezeichen anlegen oder über das Menü des Browsers installieren.
+
+## Umzug aus der Android-App
+
+Du hast HydroLotse oder TankPilot als App? So nimmst du alles mit:
+
+1. In der App **Mehr → Sicherung → Sicherung speichern** antippen.
+2. HydroLotse im Browser öffnen und gleich auf der ersten Seite **Ich habe schon eine Sicherung** wählen. Läuft es dort schon: **Mehr → Sicherung → Sicherung laden**.
+3. Die Datei aus den Downloads auswählen.
+
+Fotos sind nicht in der Sicherung. Speichere wichtige Bilder vorher einzeln. Lösch die App erst, wenn im Browser alles da ist, und trag danach nur noch an einer Stelle ein.
 
 ## Die ersten Schritte
 
@@ -124,7 +136,7 @@ Eine ausführliche Anleitung findest du in der App unten unter **Mehr**.
 - In der **Düngerliste** ist am Anfang nichts eingeschaltet. Du wählst nur, was du wirklich hast, und kannst jeden Wert ändern.
 - **Vergleiche die Werte immer mit deinem Etikett**, auch bei geprüften Düngern. Hersteller ändern ihre Mischungen. Ist eine Angabe unklar, steht dort „unsicher“.
 - Die Ziel-EC richtet sich nach deinem Wasser. Hartes Wasser bekommt einen etwas höheren Zielwert als Osmosewasser.
-- Die App ist für einen Tank gemacht und kostenlos.
+- Die App beginnt mit einem Tank. Verkleinerst du später die Anzahl, werden benutzte Tanks nur ausgeblendet, das Tagebuch bleibt.
 - Zitronensäure und Mischungen aus mehreren Säuren werden nicht unterstützt.
 - Die Nährstoffwerte im Tank sind zwischen zwei Neuansätzen geschätzt. Die Messung hat immer Vorrang.
 - Der Pflanzendoktor gibt eine Einschätzung, keine sichere Diagnose.
@@ -132,25 +144,22 @@ Eine ausführliche Anleitung findest du in der App unten unter **Mehr**.
 ## Häufige Fragen
 
 **Brauche ich Internet?**
-Nur zum Herunterladen. Danach läuft alles auf dem Handy.
+Nur beim ersten Öffnen und für neue Fassungen. Danach läuft alles auf deinem Gerät.
 
-**Gibt es die App für das iPhone?**
-Nein, nur für Android.
+**Wie bekomme ich eine neue Fassung?**
+Von selbst. Ist Internet da, holt sich HydroLotse die neue Fassung im Hintergrund und nutzt sie beim nächsten Öffnen. Welche läuft, steht unter **Mehr**.
+
+**Kann ich Handy und PC gemeinsam nutzen?**
+Jedes Gerät hat seinen eigenen Stand, es gibt keinen Abgleich. Mit einer Sicherung nimmst du deinen Stand auf ein anderes Gerät mit, sie ersetzt dort alles.
+
+**Kann mich HydroLotse erinnern?**
+Nein, Meldungen gehen im Browser nicht. Was ansteht, zeigen Übersicht und Kalender, wenn du sie öffnest.
 
 **Meine EC wird in µS/cm oder ppm angezeigt. Geht das?**
 Ja, die Einheit für die Eingabe stellst du unter **Mehr** um.
 
-**Die Erinnerung kommt nicht oder zu spät.**
-Schalte sie im Kalender ein und erlaube der App Benachrichtigungen. Android zeigt die Meldung bis zu einer Stunde später, im Energiesparmodus manchmal noch später.
-
-**Warum heißt die App nicht mehr TankPilot?**
+**Warum hieß die App früher TankPilot?**
 Den Namen gibt es schon bei anderen Apps. Alte Sicherungen und Dünger-Dateien aus TankPilot kannst du weiter laden.
-
-**Android warnt vor der Installation. Ist das normal?**
-Ja, das passiert bei jeder App, die nicht aus dem Play Store kommt. Mit der [Prüfsumme](#prüfsumme) kannst du kontrollieren, ob deine Datei unverändert ist.
-
-**Wie ziehe ich auf ein neues Handy um?**
-Auf dem alten Handy eine Sicherung speichern, auf das neue kopieren und dort laden. Fotos musst du einzeln in die Galerie speichern und mitnehmen.
 
 **Was verrät mein Wochenrückblick über mich?**
 Namen von Tank und Pflanzen, Notizen und Erntegewichte kommen nie hinein, auch Standort und Kameradaten deiner Fotos nicht. Vom Wasser steht nur da, ob es weich, mittel oder hart ist. Die Dünger stehen so da, wie du sie benannt hast. Schau vor dem Posten trotzdem, was auf deinen Fotos zu sehen ist.
@@ -160,15 +169,9 @@ Schreib an wurzelpilot@gmail.com.
 
 ## Deine Daten
 
-HydroLotse hat keine Internet-Berechtigung und kann selbst nichts verschicken. Es gibt kein Konto, keine Werbung und keine Auswertung.
+Tanks, Tagebuch, Fotos und Einstellungen liegen nur im Browser auf deinem Gerät. HydroLotse schickt sie nirgendwohin. Es gibt kein Konto, keine Werbung und keine Auswertung. Die Seite selbst liegt bei GitHub, und GitHub sieht beim Abruf wie jeder Anbieter deine IP-Adresse.
 
-Die App nutzt drei Berechtigungen. Zwei sind nur für die Erinnerung: Benachrichtigungen zeigen und nach einem Neustart des Handys weiterlaufen. Die Erinnerung ist aus, bis du sie einschaltest. Die dritte ist für die Vibration.
-
-Tanks, Tagebuch und Einstellungen speichert die App an zwei Stellen auf dem Handy. Geht eine kaputt, nimmt sie beim Start die andere.
-
-Ist auf deinem Handy die Android-Sicherung an, kann Android die Tankdaten in deinem Google-Konto sichern, Fotos nicht. Das macht Android, nicht die App. Du kannst es in den Einstellungen des Handys ausschalten. Verlass dich nicht nur darauf.
-
-Speichere ab und zu eine Sicherung: **Mehr → App & Sicherung → Sicherung speichern**. Fotos sind darin nicht enthalten.
+**Löschst du die Browserdaten, sind auch Tanks und Tagebuch weg.** Auch ein privates Fenster behält nichts. Speichere deshalb regelmäßig eine Sicherung: **Mehr → Sicherung → Sicherung speichern**. Fotos sind darin nicht enthalten.
 
 ## Sicherheit und Haftung
 
@@ -182,14 +185,16 @@ Beachte die Gesetze deines Landes, auch beim Anbau und beim Kauf von Säuren.
 
 Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird keine Haftung für Schäden an Gesundheit, Pflanzen oder Sachen übernommen, die aus der Anwendung der Ergebnisse entstehen. Maßgeblich sind die Etiketten und Sicherheitsdatenblätter der verwendeten Produkte.
 
-## Nutzung
+## Quellcode und Lizenz
 
-© 2026–2027 HydroLotse. Alle Rechte vorbehalten. Du darfst die App für den eigenen Gebrauch kostenlos nutzen. Verändern oder weiterverbreiten ist ohne Erlaubnis nicht gestattet.
+© 2026–2027 HydroLotse. HydroLotse ist freie Software: Du darfst sie unter den Bedingungen der [GNU General Public License, Version 3](LICENSE) nutzen, ansehen, verändern und weitergeben. Gibst du eine veränderte Fassung weiter, muss ihr Quellcode unter derselben Lizenz offen sein. Schrift und Bibliotheken von anderen stehen in [FREMDTEILE.md](FREMDTEILE.md).
 
-## Prüfsumme
+Wo was liegt:
 
-SHA-256 von `hydrolotse-1.20.0.apk`:
+- `index.html`, `js/`, `css/`: die App selbst, ohne Framework. Der Rechenkern ist `js/kern.js`, die Zielwerte stehen in `js/daten.js`
+- `js/web.js`, `sw.js`: alles für den Browser, auch der Betrieb ohne Internet
+- `android/`: die Hülle, mit der sich aus demselben Code eine Android-App bauen lässt, siehe [android/LIESMICH-APK.md](android/LIESMICH-APK.md)
+- `tests/`: `node tests/kern.test.js` und so weiter, die Tests der Oberfläche (`*.ui.js`) brauchen Playwright
+- `ENTWICKLUNG.md`: Regeln und Stolperstellen für Änderungen, `LIESMICH.md`: was in welcher Fassung neu ist
 
-```
-edd9cd58ae87b2178e0f2be22de56ba9efb4cd0f7217e58c60bc81e920756bf0
-```
+Fehler und Vorschläge gern unter [Issues](../../issues) oder an wurzelpilot@gmail.com.
