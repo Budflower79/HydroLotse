@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rechenkern prüfen</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    font-family: system-ui, -apple-system, Roboto, sans-serif;
+    background: #0E1B2A; color: #E7EFEB; margin: 0;
+    padding: 20px 18px calc(20px + env(safe-area-inset-bottom, 0px));
+    line-height: 1.5;
+  }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .klein { font-size: 15px; color: #9DB3AD; }
+  .ok { font-size: 20px; font-weight: 700; color: #6FD08C; margin: 18px 0 6px; }
+  .schlecht { font-size: 20px; font-weight: 700; color: #E88C6A; margin: 18px 0 6px; }
+  ul { padding-left: 20px; }
+  li { font-size: 14px; color: #E7EFEB; margin-bottom: 4px; }
+  button {
+    margin-top: 20px; font: inherit; font-weight: 700; color: #0E1B2A;
+    background: #6FD08C; border: 0; border-radius: 24px; padding: 12px 22px;
+  }
+</style>
+</head>
+<body>
+<h1>Rechenkern prüfen</h1>
+<p class="klein">Vergleicht die App mit denselben festen Rezepten wie der Test auf dem Rechner.</p>
+<div id="ausgabe">Prüfe …</div>
+<button onclick="location.href='index.html'">Zurück zur App</button>
+<script src="selbsttest.js"></script>
+</body>
+</html>

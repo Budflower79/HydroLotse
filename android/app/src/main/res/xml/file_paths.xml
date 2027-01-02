@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nur diese Unterordner des App-Caches sind freigegeben: für die Kamera und für das Teilen des Wochenrückblicks. -->
+<paths>
+    <cache-path name="gewahlt" path="gewahlt/" />
+    <cache-path name="teilen" path="teilen/" />
+</paths>

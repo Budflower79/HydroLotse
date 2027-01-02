@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TankPilot" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">#0E1B2A</item>
+        <item name="android:navigationBarColor">#0E1B2A</item>
+        <item name="android:windowBackground">#0E1B2A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

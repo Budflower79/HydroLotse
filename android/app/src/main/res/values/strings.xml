@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HydroLotse</string>
+    <string name="sicherung_fehler">Sicherung konnte nicht gespeichert werden.</string>
+</resources>

@@ -1,0 +1,2 @@
+Atkinson Hyperlegible (Braille Institute), Schriftschnitte Latin 400 und 700, Lizenz SIL OFL 1.1 (siehe OFL-Lizenz.txt).
+Quelle: npm-Paket @fontsource/atkinson-hyperlegible 5.3.0. Die Schrift ist fest in der App; es gibt keinen Abruf aus dem Netz.
