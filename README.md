@@ -37,9 +37,9 @@ Du trägst dein Wasser ein, wählst deine Dünger aus einer Liste oder gibst sie
 | :---: | :---: | :---: |
 | <img src="bilder/7-tagebuch.png" alt="Tagebuch mit Verlauf von EC und pH" width="240"> | <img src="bilder/8-doktor.png" alt="Pflanzendoktor mit Zeichnungen der Blätter" width="240"> | <img src="bilder/9-einschaetzung.png" alt="Rückfrage und Einschätzung des Pflanzendoktors" width="240"> |
 
-| **Plus-Knopf** |
-| :---: |
-| <img src="bilder/10-plus-menue.png" alt="Geöffneter Plus-Knopf mit großen Knöpfen zum Eintragen" width="240"> |
+| **Plus-Knopf** | **Wochenrückblick** |
+| :---: | :---: |
+| <img src="bilder/10-plus-menue.png" alt="Geöffneter Plus-Knopf mit großen Knöpfen zum Eintragen" width="240"> | <img src="bilder/11-wochenrueckblick.jpg" alt="Wochenrückblick als Bild mit pH, EC, Salzen und Säuren" width="240"> |
 
 Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rechnet sie für dein Wasser und deine Dünger aus.
 
@@ -77,6 +77,7 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Kalender:** Messen, Lösungswechsel, Phase, Kalibrieren und Ernte trägt die App selbst ein, eigene Aufgaben kommen dazu
 - **Erinnerung:** auf Wunsch einmal am Tag eine Meldung, auch bei geschlossener App
 - **Tagebuch:** Messungen mit Verlauf, Notizen, Fotos, Training, Schnitt und Ernte, auch je Pflanze
+- **Wochenrückblick zum Posten:** macht aus sieben Tagen ein Bild und einen Text für Forum oder Discord, mit pH und EC, Salzen und Säuren pro Liter, Wasserhärte und bis zu vier eigenen Fotos. Du wählst ab, was du nicht zeigen willst. Die App lädt nichts hoch, du postest selbst
 - **Licht & Luft:** Temperatur, Luftfeuchte und Lampe mit Zielwerten für jede Phase, auch die Tageslichtmenge (DLI)
 
 ### Helfen
@@ -85,12 +86,15 @@ Die Werte auf den Bildern sind Beispiele. Mengen nicht abschreiben, die App rech
 - **Erst prüfen, dann anheben:** Vor jeder Korrektur schaut er auf pH, EC und Wurzeln.
 - **Warnung vor dem Mischen:** wenn der Verlauf gegen mehr Dünger spricht
 - **Verlauf im Blick:** Springt oder fällt EC oder pH, sagt die App, ob du nachmessen, beobachten oder den Tank wechseln solltest
+- **Wochen-Check:** fragt einmal pro Woche nach Wurzeln, Luftstein und Blättern, damit Probleme früh auffallen. Du kannst ihn ausschalten
+- **pH-Messfehler:** Passt ein pH-Wert nicht zum Verlauf, rät die App zum Nachmessen, bevor sie eine Menge nennt
+- **Trefferquote:** zeigt dir, wie oft der Pflanzendoktor richtig lag
 - **Lernt mit:** merkt sich, was bei dir geholfen hat
 - Am Rezept ändert er nie etwas ohne dich.
 
 ## Installieren
 
-1. Unter **[Releases](../../releases/latest)** die Datei `hydrolotse-1.19.0.apk` herunterladen.
+1. Unter **[Releases](../../releases/latest)** die Datei `hydrolotse-1.20.0.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Fragt Android nach „Unbekannte Apps installieren“, für diesen Browser oder Dateimanager erlauben. Danach kannst du die Erlaubnis wieder ausschalten.
 4. HydroLotse öffnen und die Einrichtung durchgehen.
@@ -148,6 +152,9 @@ Ja, das passiert bei jeder App, die nicht aus dem Play Store kommt. Mit der [Pr�
 **Wie ziehe ich auf ein neues Handy um?**
 Auf dem alten Handy eine Sicherung speichern, auf das neue kopieren und dort laden. Fotos musst du einzeln in die Galerie speichern und mitnehmen.
 
+**Was verrät mein Wochenrückblick über mich?**
+Namen von Tank und Pflanzen, Notizen und Erntegewichte kommen nie hinein, auch Standort und Kameradaten deiner Fotos nicht. Vom Wasser steht nur da, ob es weich, mittel oder hart ist. Die Dünger stehen so da, wie du sie benannt hast. Schau vor dem Posten trotzdem, was auf deinen Fotos zu sehen ist.
+
 **Ich habe eine andere Frage.**
 Schreib an wurzelpilot@gmail.com.
 
@@ -181,8 +188,8 @@ Die App ist eine Rechenhilfe ohne Gewähr. Soweit gesetzlich zulässig, wird kei
 
 ## Prüfsumme
 
-SHA-256 von `hydrolotse-1.19.0.apk`:
+SHA-256 von `hydrolotse-1.20.0.apk`:
 
 ```
-e42ac1ad6283df00f6664007df7a7d2252b8d646d76aa96ffb8c7fc332e30d31
+edd9cd58ae87b2178e0f2be22de56ba9efb4cd0f7217e58c60bc81e920756bf0
 ```
